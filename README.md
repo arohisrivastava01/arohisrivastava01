@@ -1,4 +1,4 @@
-<h1>Hi there, I'm Arohi Srivastava! 👋</h1>
+<h1>Hi there, I'm Arohi Srivastava! </h1>
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=58A6FF&vCenter=true&width=780&height=36&lines=MCA+Student+%40+MIT+Manipal;Building+Full-Stack+%26+AI+Tools;C%2B%2B+%E2%80%A2+Oracle+SQL+%E2%80%A2+JavaScript" alt="Typing SVG" />
