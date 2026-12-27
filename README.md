@@ -1,4 +1,4 @@
-# Hi, I'm Arohi Srivastava!
+# Hi, I'm Arohi Srivastava
 ![Open for Software Engineering Internships](https://img.shields.io/badge/🚀_Open_for_Software_Engineering_Internships-161b22?style=flat)
 
 ### 🛠️ Tech Stack & Skills
